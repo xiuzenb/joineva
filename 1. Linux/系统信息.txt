@@ -1,0 +1,88 @@
+操作系统和内核信息
+Linux DESKTOP-S5UBJ4C 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+CPU 信息
+Architecture:             x86_64
+  CPU op-mode(s):         32-bit, 64-bit
+  Address sizes:          46 bits physical, 48 bits virtual
+  Byte Order:             Little Endian
+CPU(s):                   20
+  On-line CPU(s) list:    0-19
+Vendor ID:                GenuineIntel
+  Model name:             Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.90GHz
+    CPU family:           6
+    Model:                63
+    Thread(s) per core:   2
+    Core(s) per socket:   10
+    Socket(s):            1
+    Stepping:             2
+    BogoMIPS:             5786.60
+    Flags:                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse s
+                          se2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology cpuid
+                           tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 movbe popcnt aes xsav
+                          e avx f16c rdrand hypervisor lahf_lm abm pti ssbd ibrs ibpb stibp tpr_shadow ept vpid ept_ad f
+                          sgsbase bmi1 avx2 smep bmi2 erms invpcid xsaveopt vnmi md_clear flush_l1d arch_capabilities
+Virtualization features:
+  Virtualization:         VT-x
+  Hypervisor vendor:      Microsoft
+  Virtualization type:    full
+Caches (sum of all):
+  L1d:                    320 KiB (10 instances)
+  L1i:                    320 KiB (10 instances)
+  L2:                     2.5 MiB (10 instances)
+  L3:                     25 MiB (1 instance)
+NUMA:
+  NUMA node(s):           1
+  NUMA node0 CPU(s):      0-19
+Vulnerabilities:
+  Gather data sampling:   Not affected
+  Itlb multihit:          KVM: Mitigation: VMX disabled
+  L1tf:                   Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable
+  Mds:                    Mitigation; Clear CPU buffers; SMT Host state unknown
+  Meltdown:               Mitigation; PTI
+  Mmio stale data:        Mitigation; Clear CPU buffers; SMT Host state unknown
+  Reg file data sampling: Not affected
+  Retbleed:               Not affected
+  Spec rstack overflow:   Not affected
+  Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+  Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+  Spectre v2:             Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP conditional; RSB filling; PBRSB-eIBRS
+                           Not affected; BHI Retpoline
+  Srbds:                  Not affected
+  Tsx async abort:        Not affected
+
+内存信息
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       922Mi        14Gi       4.5Mi       691Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+磁盘信息
+NAME  MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0   7:0    0   598M  1 loop /mnt/wsl/docker-desktop/cli-tools
+loop1   7:1    0 651.4M  1 loop
+sda     8:0    0 388.4M  1 disk
+sdb     8:16   0   186M  1 disk
+sdc     8:32   0     4G  0 disk [SWAP]
+sdd     8:48   0     1T  0 disk /mnt/wsl/docker-desktop/docker-desktop-user-distro
+sde     8:64   0     1T  0 disk
+sdf     8:80   0     1T  0 disk /mnt/wslg/distro
+                                /
+
+网络信息
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1480
+        inet 172.21.155.170  netmask 255.255.240.0  broadcast 172.21.159.255
+        inet6 fe80::215:5dff:fe11:89fd  prefixlen 64  scopeid 0x20<link>
+        ether 00:15:5d:11:89:fd  txqueuelen 1000  (Ethernet)
+        RX packets 9233  bytes 7667684 (7.6 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 4777  bytes 331518 (331.5 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 56  bytes 4929 (4.9 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 56  bytes 4929 (4.9 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
